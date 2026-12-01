@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+  <application android:label="FRIDAY Reminders" android:allowBackup="false">
+    <receiver android:name=".Schedule" android:exported="true" android:permission="android.permission.DUMP"/>
+    <receiver android:name=".Speak" android:exported="false"/>
+  </application>
+</manifest>
